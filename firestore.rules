@@ -1,0 +1,29 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function owns(uid) { return signedIn() && request.auth.uid == uid; }
+
+    match /users/{uid} {
+      allow read: if owns(uid);
+      // Clients may create their own student profile, but cannot set an admin role.
+      allow create: if owns(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.role == 'student';
+      allow update: if owns(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.role == resource.data.role;
+      allow delete: if false;
+    }
+
+    // Every study record is isolated beneath the authenticated user's profile.
+    match /users/{uid}/{collectionName}/{recordId} {
+      allow read, create, update, delete: if owns(uid)
+        && collectionName in ['materials', 'summaries', 'flashcards', 'questions', 'quizAttempts', 'activities'];
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
