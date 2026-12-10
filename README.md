@@ -4,6 +4,15 @@ Thabet is an AI-powered learning platform developed as a Computer Science gradua
 
 The application accepts PDF and PowerPoint (`.pptx`) materials, extracts readable text, and uses an AI service to generate summaries, flashcards, and multiple-choice practice questions. It supports Arabic and English learning experiences.
 
+## 🎬 Project Demo
+
+Watch the demonstration of **Thabet – AI-Powered Learning Platform** on YouTube:
+
+[![Watch Thabet Demo](https://img.youtube.com/vi/kVTgAiHnoSQ/0.jpg)](https://youtu.be/kVTgAiHnoSQ)
+
+[▶ Watch Full Demo on YouTube](https://youtu.be/kVTgAiHnoSQ)
+
+
 ## Key Features
 
 - **Authentication:** student registration, sign-in, and password reset using Firebase Authentication.
