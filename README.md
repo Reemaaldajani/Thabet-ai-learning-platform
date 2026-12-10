@@ -12,6 +12,28 @@ Watch the demonstration of **Thabet – AI-Powered Learning Platform** on YouTub
 
 [▶ Watch Full Demo on YouTube](https://youtu.be/kVTgAiHnoSQ)
 
+---
+
+## 🖥️ Project Overview
+
+![Thabet Project Overview](docs/images/01-project-overview.webp)
+
+## ✨ Key Features
+
+![Thabet Features](docs/images/05-features.webp)
+
+## ⚙️ How It Works
+
+![How Thabet Works](docs/images/04-how-it-works.webp)
+
+## 🏗️ System Architecture
+
+![Thabet System Architecture](docs/images/03-system-architecture.webp)
+
+## 🔥 Firebase Database Architecture
+
+![Firebase Database Architecture](docs/images/02-database-architecture.webp)
+
 
 ## Key Features
 
